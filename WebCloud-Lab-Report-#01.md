@@ -36,5 +36,4 @@
 <hr>
 
 ## Youtube Video Tutorial
-### If a short clip makes more sense to you....
-<iframe width="750" height="500" src="https://www.youtube.com/embed/d5k8nsiEjk4?ecver=1" frameborder="0" allowfullscreen></iframe>
+### If a short clip makes more sense to you.... Click <a href="https://www.youtube.com/embed/d5k8nsiEjk4?ecver=1">HERE </a>
