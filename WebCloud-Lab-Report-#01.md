@@ -32,3 +32,9 @@
 ![](https://github.com/datarocksAmy/APL_WebCloud/blob/master/Lab%20Assignment/Lab01/Documentation/cloneGit.png)<br><br>
 > ### Add the new repository to the local machine.
 > ### After adding your directory to your local file of the new repository, everything is set! 
+
+<hr>
+
+## Youtube Video Tutorial
+### If a short clip makes more sense to you....
+<iframe width="750" height="500" src="https://www.youtube.com/embed/d5k8nsiEjk4?ecver=1" frameborder="0" allowfullscreen></iframe>
