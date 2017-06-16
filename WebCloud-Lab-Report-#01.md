@@ -1,4 +1,3 @@
-# WebCloud Lab Report #01
 ## Lab #01 - Create New Repository on Github & Clone to local.
 ### Step #01
 ![](https://github.com/datarocksAmy/APL_WebCloud/blob/master/Lab%20Assignment/Lab01/Documentation/ClickNew.png)<br><br>
