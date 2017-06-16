@@ -38,4 +38,5 @@
 ### If a short clip makes more sense to you.... Click <a href="https://www.youtube.com/embed/d5k8nsiEjk4?ecver=1">HERE </a>
 
 <hr>
-## Code Source <a href="https://github.com/datarocksAmy/APL_WebCloud/blob/master/Lab%20Assignment/Lab01/Source/index.html">HERE </a>
+## HTML Code 
+<a href="https://github.com/datarocksAmy/APL_WebCloud/blob/master/Lab%20Assignment/Lab01/Source/index.html">Source</a>
