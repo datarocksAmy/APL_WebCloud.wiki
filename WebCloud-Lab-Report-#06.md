@@ -1,4 +1,4 @@
-# **Student/Admin Portal Page**
+## Lab #06 - Student/Admin Portal Page using NodeJS and MongoDB
 
 ![](https://github.com/datarocksAmy/APL_WebCloud/blob/master/Lab%20Assignment/Lab06/Documentation/portalPage.png)<br><br>
 
