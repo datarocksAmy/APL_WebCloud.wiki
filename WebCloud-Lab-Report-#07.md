@@ -17,5 +17,11 @@
 
 ![]()<br><br>
 > ## Daily Stock Price Change in % ( Heat Map Visualization ) :
-> ### Historical stock prices for Seaboard Corp (SEB) are from Yahoo ![Finance](https://finance.yahoo.com/quote/seb?ltr=1)
+> ### Historical stock prices for Seaboard Corp (SEB) are obtained from <a href="https://finance.yahoo.com/quote/seb?ltr=1"> Yahoo! Finance <a> in CSV form. The data is as of 01/01/2012 - 07/26/2017.
+> ### Based on the opening, closing, adjusted prices of the stock on that day, along with the trading volume, we can get the daily price percentage change as of that week. The darker the blue, more positive increase on the price that day. The darker the red(orange-ish), the more on decreasing on the price.
+> ### Notice on weekends or holidays the cell will be blank(white) since the market is closed. The rest of July doesn't have data yet so they're all blank as well. ( It's in the future!! )
+> ### 
+
 ![]()<br><br>
+
+> ## Average Stock Price by Month from 2012-2017 July :
