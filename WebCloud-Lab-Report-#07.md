@@ -16,4 +16,5 @@
 ## Lab #07-2 - Seaboard Corp (SEB) Stock Price : Daily Price Changes in Heat Map + Average Stock Price by Month in Bar Chart
 
 ![]()<br><br>
+> ## Daily Price Change in % ( Heat Map Visualization ) :
 ![]()<br><br>
