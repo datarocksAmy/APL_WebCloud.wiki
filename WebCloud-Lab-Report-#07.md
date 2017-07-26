@@ -27,4 +27,4 @@
 > ### Same source of historical stock prices (in this case only Adjusted Close) are used to calculate the average for each month.
 > ### Bar chart is plotted by month for x-axis and average stock price for y-axis.
 > ### Different colors represent year from 2012 to 2017.
-> ### From the graph you can definitely see the company is growing rapidly in the past 5 years and I'm pretty sure it will continue to grow!
+> ### From the graph you can definitely see the company is growing rapidly and steadily in the past 5 years. I believe it will continue to grow!
