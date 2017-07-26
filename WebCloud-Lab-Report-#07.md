@@ -10,4 +10,10 @@
 
 ![](https://github.com/datarocksAmy/APL_WebCloud/blob/master/Lab%20Assignment/Lab07/Documentation/TreeMap.png)<br><br>
 > ### An alternative plot - a treemap - is made with the same data source. In this graph, more trending hashtags can fit in the same graph than the first one.
- 
+
+<hr>
+
+## Lab #07-2 - Seaboard Corp (SEB) Stock Price : Daily Price Changes in Heat Map + Average Stock Price by Month in Bar Chart
+
+![]()<br><br>
+![]()<br><br>
