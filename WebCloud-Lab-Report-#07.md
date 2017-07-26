@@ -24,6 +24,8 @@
 > ### Notice on weekends or holidays the cell will be blank(white) since the market is closed. The rest of July doesn't have data yet so they're all blank as well. ( It's in the future!! )
 > ### 
 
+<hr>
+
 ![](https://github.com/datarocksAmy/APL_WebCloud/blob/master/Lab%20Assignment/Lab07/Documentation/SEB%20Average%20Stock%20Price%20by%20month%20Bar%20Chart.png)<br><br>
  ( <a href="https://bl.ocks.org/mbostock/3887051"> Reference </a> )
 > ## Average Stock Price by Month from 2012-2017 July :
