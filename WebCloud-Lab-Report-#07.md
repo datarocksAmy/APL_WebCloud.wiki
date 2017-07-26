@@ -16,5 +16,6 @@
 ## Lab #07-2 - Seaboard Corp (SEB) Stock Price : Daily Price Changes in Heat Map + Average Stock Price by Month in Bar Chart
 
 ![]()<br><br>
-> ## Daily Price Change in % ( Heat Map Visualization ) :
+> ## Daily Stock Price Change in % ( Heat Map Visualization ) :
+> ### Historical stock prices for Seaboard Corp (SEB) are from Yahoo ![Finance](https://finance.yahoo.com/quote/seb?ltr=1)
 ![]()<br><br>
